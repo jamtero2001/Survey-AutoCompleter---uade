@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "UADE Survey AutoCompleter",
+  "description": "Pre-fills UADE course surveys with 'No evaluar' to unlock navigation.",
+  "version": "0.1.0",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://*.uade.edu.ar/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.uade.edu.ar/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
